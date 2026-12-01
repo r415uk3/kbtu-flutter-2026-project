@@ -136,6 +136,17 @@ If a release is built without `--dart-define-from-file=env/prod.json` it gets
 the defaults: About says `local`. With a default host like `10.0.2.2:8080`
 the phone would show the Offline view, and About would say why in one line.
 
+**The two runs** (debug, on the iOS Simulator, so without airplane mode):
+
+| Run | Users | About |
+|---|---|---|
+| `--dart-define=USE_FAKES=true` | 2 users, Leanne Graham and Ervin Howell | `1.0.1 (2)` · debug · local · `jsonplaceholder.typicode.com` |
+| `--dart-define=ENV=staging --dart-define=API_HOST=example.invalid` | "No connection" and Retry | `1.0.1 (2)` · debug · staging · `example.invalid` |
+
+The real API has 10 users, so 2 means the fake repository was used. In both
+runs Settings shows the "Developer: API host" tile, because they are debug
+builds.
+
 ## Level 4: An icon, a splash and a name
 
 - `assets/icon/icon.png` (1024×1024, no alpha) and
