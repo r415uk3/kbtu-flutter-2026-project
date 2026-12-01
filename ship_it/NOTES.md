@@ -45,8 +45,8 @@ to `+2`, rebuilt: `versionCode='2'`.
 - The key: `keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA
   -keysize 2048 -validity 10000 -alias upload`. It lives in my home folder,
   outside the repository.
-- **Backup:** TODO, copy `upload-keystore.jks` off this laptop and write the
-  place here (not the password).
+- **Backup:** a copy of `upload-keystore.jks` is in my Google Drive, not only
+  on this laptop. The password is not stored next to it.
 - `android/key.properties` has `storePassword`, `keyPassword`,
   `keyAlias=upload` and the absolute `storeFile`.
 - `build.gradle.kts` loads it into `keystoreProperties`, creates

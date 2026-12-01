@@ -34,7 +34,7 @@ Both are gitignored, so a fresh clone can only build debug.
 - [x] 3. Version bumped, build number went up — `version: 1.0.1+2` (pubspec.yaml)
 - [x] 4. Keys are ignored and were never committed — `git log --all --diff-filter=A --name-only | grep -e jks -e key.properties` prints nothing
 - [x] 5. Release is signed with my upload key, not the debug key — `apksigner verify --print-certs` (output in NOTES.md)
-- [ ] 6. The keystore is backed up somewhere that is not this laptop — place in NOTES.md
+- [x] 6. The keystore is backed up somewhere that is not this laptop — Google Drive (NOTES.md)
 - [x] 7. Host and environment are set at build time — `env/prod.json`, `grep -rn fromEnvironment lib/` prints only `env.dart`
 - [x] 8. Developer switches are behind `kDebugMode` — settings_screen.dart, main.dart
 - [x] 9. My icon, adaptive on Android — `mipmap-anydpi-v26/ic_launcher.xml`
