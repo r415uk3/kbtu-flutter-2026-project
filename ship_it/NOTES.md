@@ -213,3 +213,7 @@ the same.)
 | About | `1.0.1 (2002)` · release · prod · `jsonplaceholder.typicode.com` |
 
 `screenshot_about_release.png` is the About screen from the phone.
+
+**GitHub Release:** `v1.0.1`, titled "Users 1.0.1+2", with
+`app-arm64-v8a-release.apk` attached. `screenshot_release_page.png` is the
+release page.

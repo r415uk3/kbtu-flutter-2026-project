@@ -6,6 +6,8 @@ environments chosen at build time, an icon, a splash and an About screen.
 
 See NOTES.md for each level.
 
+Try it on your phone: [Users 1.0.1+2](https://github.com/r415uk3/kbtu-flutter-2026-project/releases/tag/v1.0.1), download `app-arm64-v8a-release.apk`.
+
 ## Four ways to run
 
 ```
@@ -40,7 +42,7 @@ Both are gitignored, so a fresh clone can only build debug.
 - [x] 11. Display name is "Users" — `android:label`, `CFBundleDisplayName`
 - [x] 12. INTERNET is in the main manifest — `aapt2 dump badging` shows `android.permission.INTERNET`
 - [x] 13. Built with `--obfuscate --split-debug-info`, symbols archived with the APK — `releases/1.0.1+2/`
-- [ ] 14. Installed from the file on a real phone over mobile data, and published as a GitHub Release — `screenshot_about_release.png`, `screenshot_release_page.png`
+- [x] 14. Installed from the file on a real phone over mobile data, and published as a GitHub Release — `screenshot_about_release.png`, `screenshot_release_page.png`
 
 ## Quality checklist
 
