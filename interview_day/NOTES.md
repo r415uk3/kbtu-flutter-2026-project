@@ -48,7 +48,7 @@ the work was done every week. What they also see: most commits are one big
 
 ## Level 2: The CV
 
-CV: TODO (`docs/cv.pdf` or a private link)
+CV: https://drive.google.com/file/d/1mOjHI-1SAoyvCkPpW1z40TrbeSXlD5QU/view?usp=sharing
 
 The project paragraph:
 
