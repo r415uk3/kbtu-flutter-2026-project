@@ -2,8 +2,9 @@
 
 A multi-screen Android app that shows users from a REST API, works offline from a cache, and is for anyone who wants to see a small Flutter client built the honest way.
 
-| ![list](docs/list.png) | ![offline](docs/offline.png) |
+| <img src="docs/offline.png" width="260" alt="Users list from the cache with the offline banner"> | <img src="docs/about.png" width="260" alt="About screen of the release build"> |
 |---|---|
+| Users list, served from the cache with no connection | About screen of the signed release build, v1.0.1 |
 
 ## Run it
 ```

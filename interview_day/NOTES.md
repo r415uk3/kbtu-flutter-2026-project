@@ -27,7 +27,7 @@ Checklist for the profile and the repository:
 - [ ] Lab 2 pinned, and one more repository
 - [ ] repository name says what it is, one-sentence description
 - [ ] topics: `flutter`, `dart`, `provider`
-- [ ] README from `lab2_readme.md` with `docs/list.png` and `docs/offline.png`
+- [ ] README from `lab2_readme.md` with `docs/offline.png` and `docs/about.png`
 - [ ] team table filled in
 
 **The contribution graph.** `git log --oneline` of this repository is one
@@ -38,8 +38,8 @@ the work was done every week. What they also see: most commits are one big
 
 **Ninety seconds on my profile** (private window, timer):
 
-- saw: TODO
-- did not see: TODO
+- saw: the stack, selected work, pinned repos, good detailed READMEs, good consistent commit message formats
+- did not see: screenshots in the Flutter repo's README, or any contact besides LinkedIn. The profile also had no company, I added it after this check.screenshots in the Flutter repo's README, or any contact besides LinkedIn
 
 **Ninety seconds on a classmate's profile:**
 
