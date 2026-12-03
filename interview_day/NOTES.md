@@ -43,8 +43,10 @@ the work was done every week. What they also see: most commits are one big
 
 **Ninety seconds on a classmate's profile:**
 
-- whose: TODO
-- what I would ask them first, in three sentences: TODO
+- whose: Kabden Islam, github.com/islam171
+- saw: a profile README, five pins (a shop layout and three small REST APIs in PHP and JavaScript), 267 contributions this year
+- did not see: descriptions on four of the five pins, a Flutter repo among the pins (`flutter-2026-islam` exists but is not pinned and GitHub shows it as C++), the same city in the bio (Pavlodar) and in the README (Almaty)
+- what I would ask them first, in three sentences: Three of your pins are product APIs written twice, in PHP and in JavaScript. Which one did you write second, and what did you do differently because of the first? I ask because the repos have no descriptions, so I cannot tell which one you would want me to open.
 
 ## Level 2: The CV
 
@@ -73,7 +75,7 @@ Skills:
 - **Keep:** Flutter, Dart, provider, REST with http and JSON models,
   shared_preferences, secure storage, unit and widget tests, git, signed
   Android release.
-- **Learning:** TODO (anything I only followed one tutorial in)
+- **Learning:** BLoC, Firebase, GraphQL (each only from one tutorial, so not on the CV)
 
 "What would you ask me first?"
 
